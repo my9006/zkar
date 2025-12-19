@@ -20,8 +20,10 @@ const GET_RANDOM_DATE_TIME = (
     .toISOString();
 };
 
-const GET_ACCESS_TOKEN = async (request: APIRequestContext) => {
-  return await getToken(request).then((result) => result.access_token);
-};
+function pickRandomValue<T extends Record<string, any>>(record: T): T[keyof T] {
+  const values = Object.values(record);
+  return values[Math.floor(Math.random() * values.length)];
+}
 
-export { GUID, GET_RANDOM_DATE, GET_ACCESS_TOKEN, GET_RANDOM_DATE_TIME };
+
+export { GUID, GET_RANDOM_DATE, GET_RANDOM_DATE_TIME, pickRandomValue };

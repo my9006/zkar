@@ -3,10 +3,11 @@ import * as STATUS from '@/utils/httpStatusCodes';
 import { getToken } from '@/flows/authenticationFlow';
 import { createAccession } from '@/helpers/accessioningHelpers';
 import { createTestRequestFlow } from '@/flows/testRequestsFlow';
-import createTestRequestBody from '@/helpers/payloads/test-request/createTestRequestBody';
 import createAccessionRequestBody from '@/helpers/payloads/accessioning/createAccessionRequestBody';
 
-test('Accept test request body', async ({ request }) => {
+test('Accept test request body',{
+  tag: ['@smoke', '@v72'],
+}, async ({ request }) => {
   const { testRequestId } = await createTestRequestFlow(request);
   const { access_token } = await getToken(request);
   const requestBody = createAccessionRequestBody(testRequestId);

@@ -1,1 +1,1 @@
-docker compose run --rm myservice
+docker-compose up --build

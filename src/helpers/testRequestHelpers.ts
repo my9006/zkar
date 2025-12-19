@@ -1,7 +1,7 @@
 import { APIRequestContext } from '@playwright/test';
 import { KARIUS_BASE_URI } from '@/config';
 
-const createTestRequestHelper = async (
+const testRequestHelpers = async (
   request: APIRequestContext,
   token: string,
   body: Record<string, any>,
@@ -16,4 +16,4 @@ const createTestRequestHelper = async (
   });
 };
 
-export { createTestRequestHelper };
+export { testRequestHelpers };

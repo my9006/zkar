@@ -1,7 +1,7 @@
 import { APIRequestContext } from '@playwright/test';
 import { AUTHENTICATION_BASE_URL } from '@/config';
 
-const authentication = async (
+const authenticationHelpers = async (
   request: APIRequestContext,
   body: Record<string, any>,
 ) => {
@@ -14,4 +14,4 @@ const authentication = async (
   });
 };
 
-export { authentication };
+export { authenticationHelpers };

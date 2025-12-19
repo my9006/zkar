@@ -1,0 +1,25 @@
+// Base
+const KARIUS_BASE_URI: string = 'https://trsa.echo.kariusdx.com';
+const AUTHENTICATION_BASE_URL: string = 'https://dev-karius.auth0.com/oauth';
+//AUTH
+const INTEGRATION_USER_EMAIL = 'kp.institution.user@kariusdx.com'
+const INTEGRATION_USER_PW = 'Test@1234567!';
+const BRAAVOS_CLIENT_ID: string = '76kkyvPhMeVc5DAhrxd1ymRzMcOEw4JN';
+const BRAAVOS_CLIENT_SECRET: string =
+  '4UaTVD07RNGaNRUvpzOXgRLDyOQqqp5MnglGrCsDb6NEJPIzUDqn_3zVsVH9EseG';
+// MISC
+const INTEGRATION_TEST_INSTITUTION: string = '100077';
+const INTEGRATION_TEST_SPECIMEN_TYPE: string = 'StreckWholeBlood';
+const INTEGRATION_TEST_PRODUCT_TYPE: string = 'KT5';
+
+export {
+  KARIUS_BASE_URI,
+  BRAAVOS_CLIENT_ID,
+  INTEGRATION_USER_PW,
+  BRAAVOS_CLIENT_SECRET,
+  INTEGRATION_USER_EMAIL,
+  AUTHENTICATION_BASE_URL,
+  INTEGRATION_TEST_INSTITUTION,
+  INTEGRATION_TEST_PRODUCT_TYPE,
+  INTEGRATION_TEST_SPECIMEN_TYPE,
+};
